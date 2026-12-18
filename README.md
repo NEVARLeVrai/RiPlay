@@ -1,5 +1,10 @@
 # RiPlay
 
+> **About this fork**
+> I use this fork of [fast4x/RiPlay](https://github.com/fast4x/RiPlay) to work on playback and interface changes. My contributions include [switching themes without restarting](https://github.com/NEVARLeVrai/RiPlay/commit/fd4f2e6891ec30b6665320133820f2881fea8b48), [seeking from a lyric line](https://github.com/NEVARLeVrai/RiPlay/commit/acf90a9b1555b0ed37401a7098b3f31b3e63f54c) and [audio and video selection](https://github.com/NEVARLeVrai/RiPlay/commit/efe77339798cb4c321124e42b7ffb960dca3a08a).
+>
+> The project overview, download counts and release links below refer to the upstream app.
+
 <div align="center">
   <img src="./assets/design/latest/app_icon.svg" width="120" height="120" alt="RiPlay Icon"/>
   <h2>RiPlay</h2>
